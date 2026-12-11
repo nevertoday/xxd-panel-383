@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 383｜Ink Relay: keeps the photograph in the upper half and turns its subject and characteristic action into a playful chain of small anthropomorphic characters below. Free black pen lines, solid black shapes and hatching alternate across the row, with one black character anchoring the middle; the illustration and its compact text block sit on pure white, grouped in a horizontal band with generous surrounding space. A caption-like title names a specific object or action from the photograph, followed by two small English lines. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-383 or asks for a black-and-white character relay, humorous pen-line skit or compact brand-graphic poster from a photo.",
+  "short_description": "墨线接力：把照片主体画成一串黑白线描角色，演出憨趣小戏",
+  "zh-CN": {
+    "name": "墨线接力",
+    "tagline": "把照片主体和动作画成一串黑白线描角色，接力演出一出小戏。",
+    "look": "上半保留照片的真实摄影风貌。下半在纯白底上，用自由钢笔线、整块黑形和排线变化，把主体及其典型动作变成一列首尾相连的拟人角色；黑白角色交替，中段有一块整黑压住重心。角色横排在略高于中线的位置，和下方左对齐的图文收成一小簇，四周留白明显多于图文。左下有一行取自照片具体物件或动作的小标题，下面配两行英文小字，不写感悟，也不加装饰。",
+    "traits": [
+      "自由钢笔线描",
+      "黑白拟人角色接力",
+      "中段整黑重心",
+      "纯白留白",
+      "吊牌式小字"
+    ],
+    "good": [
+      "主体和动作清楚的照片：一个舞者、一位滑板手",
+      "能串成动作小戏的对象：咖啡冲煮、饺子",
+      "有清晰外形的动物、植物或日常物件"
+    ],
+    "poor": [
+      "主体不清或细节繁杂、难以提炼典型动作的照片",
+      "必须保留彩色插画、照片下方细节或大段文字的需求",
+      "需要多色装饰、复杂背景或写实复刻的需求"
+    ]
+  },
+  "en": {
+    "name": "Ink Relay",
+    "tagline": "Turns a photo's subject and action into a linked row of playful black-and-white characters.",
+    "look": "The upper half keeps the photograph's true photographic look. Below, free pen lines, solid black shapes and varied hatching turn the subject and its characteristic action into a head-to-tail row of anthropomorphic characters on pure white; black and white figures alternate, with one solid black form anchoring the middle. The row sits just above the centre, while the illustration and flush-left text below gather into a small cluster with clearly more empty space around it. At lower left, a caption-like title names a specific object or action from the photo, followed by two small English lines; there are no musings or added decorations.",
+    "traits": [
+      "Free pen-line drawing",
+      "Black-and-white character relay",
+      "Solid black centre anchor",
+      "Pure white negative space",
+      "Hang-tag-like small type"
+    ],
+    "good": [
+      "Photos with a clear subject and action: a dancer, a skateboarder",
+      "Objects that can form a little action skit: coffee brewing, dumplings",
+      "Animals, plants or everyday objects with a clear shape"
+    ],
+    "poor": [
+      "Photos with unclear subjects or too much detail to distil into a typical action",
+      "Requests to keep colour, lower-half photo detail or long text",
+      "Requests for multicolour decoration, complex backgrounds or realistic copying"
+    ]
+  },
+  "ja": {
+    "name": "ペン線リレー",
+    "tagline": "写真の主役と動きを、白黒の線描キャラクターがつなぐ小さな芝居にします。",
+    "look": "上半分には写真らしい自然な姿を残します。下半分は純白の地に、自由なペン線、黒く塗りつぶした形、さまざまなハッチングを使い、主役とその典型的な動きを、頭から尾へつながる擬人化キャラクターの列にします。白黒のキャラクターが交互に並び、中央には重心となる黒い塊がひとつ入ります。列は中央線より少し上に置き、絵と左揃えの文字を小さくまとめ、周囲には図柄より広い余白を残します。左下には写真の具体的な物や動きを表す小見出しと、その下に小さな英語の二行を添え、感想や飾りは加えません。",
+    "traits": [
+      "自由なペン線描",
+      "白黒の擬人化リレー",
+      "中央の黒い重し",
+      "純白の余白",
+      "タグ風の小さな文字"
+    ],
+    "good": [
+      "主役と動きがはっきりした写真：踊る人、スケートボーダー",
+      "小さな動きの芝居にできる題材：コーヒーを淹れる場面、餃子",
+      "形が見分けやすい動物、植物、日用品"
+    ],
+    "poor": [
+      "主役が曖昧、または典型的な動きを抜き出しにくいほど細部の多い写真",
+      "色や下半分の写真の細部、長い文章を残したい場合",
+      "多色の飾り、複雑な背景、写実的な再現を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "먹선 릴레이",
+    "tagline": "사진의 주체와 동작을 흑백 선화 캐릭터들이 이어 가는 작은 희극으로 바꿉니다.",
+    "look": "위쪽에는 사진의 실제 사진 느낌을 그대로 둡니다. 아래쪽은 순백 바탕에 자유로운 펜 선, 검게 채운 형태, 다양한 해칭을 써서 주체와 대표 동작을 머리와 꼬리가 이어지는 의인화 캐릭터 행렬로 만듭니다. 흑백 캐릭터가 번갈아 서고 가운데에는 무게중심이 되는 검은 덩어리 하나가 놓입니다. 캐릭터 줄은 중앙선보다 조금 위에 두며, 그림과 왼쪽 정렬 글을 작은 무리로 모으고 주변에는 그림보다 넓은 여백을 둡니다. 왼쪽 아래에는 사진 속 구체적인 물건이나 동작을 담은 짧은 제목, 그 밑에는 작은 영어 문장 두 줄을 두며 감상이나 장식은 넣지 않습니다.",
+    "traits": [
+      "자유로운 펜 선화",
+      "흑백 의인화 릴레이",
+      "가운데 검은 무게중심",
+      "순백 여백",
+      "행택 같은 작은 글씨"
+    ],
+    "good": [
+      "주체와 동작이 분명한 사진: 춤추는 사람, 스케이트보더",
+      "작은 동작극으로 이어질 수 있는 소재: 커피 내리기, 만두",
+      "형태가 뚜렷한 동물, 식물, 생활용품"
+    ],
+    "poor": [
+      "주체가 불분명하거나 대표 동작을 뽑기 어려울 만큼 세부가 많은 사진",
+      "색상, 아래쪽 사진의 세부, 긴 문장을 유지하려는 요청",
+      "여러 색 장식, 복잡한 배경, 사실적인 복제를 원하는 요청"
+    ]
+  },
+  "ar": {
+    "name": "تعاقب الحبر",
+    "tagline": "يحوّل العنصر وحركته في الصورة إلى صف متصل من شخصيات مرسومة بالأبيض والأسود.",
+    "look": "يحتفظ النصف العلوي بمظهر الصورة الفوتوغرافي الحقيقي. وفي الأسفل، تحوّل خطوط القلم الحرة والمساحات السوداء المصمتة وتنوعات التهشير العنصر وحركته المميزة إلى صف من الشخصيات المجسّمة المتصلة من الرأس إلى الذيل على أرضية بيضاء نقية؛ تتناوب الشخصيات السوداء والبيضاء، وتثبّت كتلة سوداء واحدة منتصف الصف. يمتد الصف أفقياً فوق خط المنتصف بقليل، وتتجمع الرسمة والكتابة المحاذية إلى اليسار في مساحة صغيرة تحيط بها فسحة بيضاء أوسع بوضوح. في أسفل اليسار عنوان قصير يسمّي غرضاً أو حركة محددة من الصورة، وتحته سطران صغيران بالإنجليزية؛ بلا خواطر أو زخارف إضافية.",
+    "traits": [
+      "رسم بخطوط قلم حرة",
+      "تعاقب شخصيات بيضاء وسوداء",
+      "كتلة سوداء في الوسط",
+      "فسحة بيضاء نقية",
+      "كتابة صغيرة كملصق الملابس"
+    ],
+    "good": [
+      "صور ذات عنصر وحركة واضحين: راقصة، متزلج على لوح",
+      "أشياء تصلح لمشهد حركي صغير: إعداد القهوة، فطائر محشوة",
+      "حيوانات أو نباتات أو أدوات يومية ذات هيئة واضحة"
+    ],
+    "poor": [
+      "صور بعناصر غير واضحة أو تفاصيل كثيرة يصعب اختزالها في حركة مميزة",
+      "طلبات الإبقاء على الألوان أو تفاصيل الصورة في الأسفل أو نص طويل",
+      "طلبات زخارف متعددة الألوان أو خلفيات معقدة أو محاكاة واقعية"
+    ]
+  }
+}
