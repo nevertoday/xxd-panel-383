@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 383｜Ink Relay: keeps the photograph in the upper half and turns its subject and characteristic action into a playful chain of small anthropomorphic characters below. Free black pen lines, solid black shapes and hatching alternate across the row, with one black character anchoring the middle; the illustration and its compact text block sit on pure white, grouped in a horizontal band with generous surrounding space. A caption-like title names a specific object or action from the photograph, followed by two small English lines. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-383 or asks for a black-and-white character relay, humorous pen-line skit or compact brand-graphic poster from a photo.",
-  "short_description": "墨线接力：把照片主体画成一串黑白线描角色，演出憨趣小戏",
+  "short_description": "横排接力小队·钢笔线描·衣服洗水标：把照片主体画成一串黑白线描角色，演出憨趣小戏",
   "zh-CN": {
-    "name": "墨线接力",
+    "name": "横排接力小队·钢笔线描·衣服洗水标",
+    "old_name": "墨线接力",
+    "open": "雪山、柠檬、花盆全长出手脚，排成一排在白纸上跑接力。",
+    "points": [
+      {
+        "title": "弯箭头串起一场接力",
+        "text": "滑板公园那张，原图男孩定在半空，摄影师踩着台阶弯腰拍。成品换成一队装扮各异的滑板人接力配合，连摄影师也踩上了板。头顶弯箭头一路往右指，停住的一跳就像还在滑。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "花盆拎着壶给同伴浇水",
+        "text": "窗台花盆那张，用粗黑钢笔线配排线给盆栽勾出手脚。中间涂黑那盆自己就是绿植，却举着壶给同伴浇水。花盆干起园丁的活，把旁边那盆淋得眯起眼。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "一长排角色怎么才不散？把正中间那个整个涂黑，两边黑白交替着来。眼睛先落在最黑的那块，再往两头走，队伍就有了重心。画一排杯子、一排鞋也能这么排。",
+    "trick_prompt": "纯白底黑白钢笔线描，拟人角色接力成横带，居中偏上不碰边；黑白交替、中段整黑；左下对齐左端配小字，空白多过图文。",
+    "when": "拍到成排物件或鲜明动作的照片：花盆、鸽子、倒咖啡、滑板。",
     "tagline": "把照片主体和动作画成一串黑白线描角色，接力演出一出小戏。",
     "look": "上半保留照片的真实摄影风貌。下半在纯白底上，用自由钢笔线、整块黑形和排线变化，把主体及其典型动作变成一列首尾相连的拟人角色；黑白角色交替，中段有一块整黑压住重心。角色横排在略高于中线的位置，和下方左对齐的图文收成一小簇，四周留白明显多于图文。左下有一行取自照片具体物件或动作的小标题，下面配两行英文小字，不写感悟，也不加装饰。",
     "traits": [
